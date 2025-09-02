@@ -1,0 +1,179 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cartoon — Encyclopedia</title>
+  <meta name="description" content="Encyclopedic article about the cartoon." />
+  <style>
+    /* Basic reset */
+    :root{--bg:#f6f6f6;--card:#fff;--muted:#6b6b6b;--accent:#3366cc;--max:1100px}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Georgia, 'Times New Roman', serif;background:var(--bg);color:#111}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}/* Page container */
+.page{max-width:var(--max);margin:28px auto;padding:18px}
+header{display:flex;gap:18px;align-items:flex-start}
+
+/* Title + summary */
+h1{font-size:2.2rem;margin:0 0 6px}
+.byline{color:var(--muted);font-size:.92rem;margin-bottom:12px}
+
+/* Two-column layout */
+.layout{display:grid;grid-template-columns:320px 1fr;gap:20px}
+
+/* Infobox card */
+.infobox{background:var(--card);padding:14px;border-radius:6px;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.infobox img{max-width:100%;display:block;border-radius:4px;margin-bottom:10px}
+.infobox table{width:100%;border-collapse:collapse;font-size:0.95rem}
+.infobox th{text-align:left;padding:6px 0;color:var(--muted);width:40%}
+.infobox td{padding:6px 0}
+.badge{display:inline-block;background:#eee;padding:3px 8px;border-radius:999px;font-size:.8rem;color:#333}
+
+/* Content area */
+main{background:transparent}
+section{background:var(--card);padding:18px;border-radius:6px;margin-bottom:14px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+h2{font-family:Arial,Helvetica,sans-serif;font-size:1.2rem;margin-top:0}
+p{line-height:1.6;margin:0 0 10px}
+
+/* Gallery */
+.gallery{display:flex;flex-wrap:wrap;gap:10px}
+.gallery img{width:calc(33.333% - 6.66px);border-radius:4px;cursor:pointer}
+
+/* References */
+ol.references{padding-left:1.1rem;margin:0}
+li.reference{margin:8px 0;color:var(--muted);font-size:.95rem}
+
+/* Small helpers */
+.infotext{font-size:.95rem;color:var(--muted);margin-bottom:10px}
+.toc{background:#fff;padding:10px;border-radius:6px}
+.toc ul{margin:0;padding-left:1rem}
+
+footer{font-size:.85rem;color:var(--muted);text-align:center;margin-top:18px}
+
+/* Responsive */
+@media (max-width:880px){
+  .layout{grid-template-columns:1fr;}
+  .gallery img{width:calc(50% - 5px)}
+}
+@media (max-width:480px){
+  .gallery img{width:100%}
+  header{flex-direction:column}
+}
+
+  </style>
+</head>
+<body>
+  <div class="page" role="main">
+    <header>
+      <div style="flex:1">
+        <h1>Cartoon</h1>
+        <div class="byline">An encyclopedic overview — <span class="infotext">Last updated: <time datetime="2025-09-02">September 2, 2025</time></span></div>
+        <p style="max-width:70%">A cartoon is a form of visual art — typically a drawing or animated sequence — created to convey humor, story, or commentary. This article summarizes the history, notable characters, production techniques, and cultural impact of cartoons.</p>
+      </div>
+      <div style="width:220px;text-align:right">
+        <div class="badge">Article</div>
+      </div>
+    </header><div class="layout" style="margin-top:16px">
+  <aside>
+    <div class="infobox" aria-label="Infobox">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Cartoon_example.svg/320px-Cartoon_example.svg.png" alt="Cartoon sample illustration" />
+      <table>
+        <tr><th>Type</th><td>Drawing / Animation</td></tr>
+        <tr><th>Origin</th><td>Early print cartoons — 18th–19th century</td></tr>
+        <tr><th>Mediums</th><td>Print, Film, Television, Web</td></tr>
+        <tr><th>Notable</th><td>Bugs Bunny · Mickey Mouse · Tintin</td></tr>
+        <tr><th>Genres</th><td>Satire, Comedy, Adventure, Educational</td></tr>
+      </table>
+      <p style="margin-top:10px;font-size:.9rem;color:var(--muted)"><strong>Pronunciation:</strong> /ˈkɑːr.tuːn/</p>
+    </div>
+
+    <div style="margin-top:12px" class="toc" aria-label="Contents">
+      <strong>Contents</strong>
+      <ul>
+        <li><a href="#history">History</a></li>
+        <li><a href="#production">Production</a></li>
+        <li><a href="#characters">Characters</a></li>
+        <li><a href="#reception">Reception &amp; impact</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#references">References</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main>
+    <section id="history">
+      <h2>History</h2>
+      <p>Cartoons evolved from satirical prints and newspaper comic strips. Early political cartoons in the 18th century used illustration to critique public figures. The 20th century brought animation — moving cartoons created frame-by-frame — and major studios popularized the medium.</p>
+      <p>This section should be expanded with citations and timelines for specific milestones, such as Winsor McCay's <em>Gertie the Dinosaur</em> (1914), the Golden Age of American animation (1920s–1960s), and the rise of television cartoons in the mid-20th century.</p>
+    </section>
+
+    <section id="production">
+      <h2>Production</h2>
+      <p>Traditional production involves storyboarding, key frames, in-betweening, ink &amp; paint, and compositing. Modern cartoons may use 2D digital tools or 3D animation software.</p>
+      <p>A sub-section can cover techniques (cel animation, stop-motion, digital), distribution channels (theatrical, TV, streaming, webtoons), and economic aspects (studios, independent creators).</p>
+    </section>
+
+    <section id="characters">
+      <h2>Characters</h2>
+      <p>Iconic characters often define a cartoon's cultural reach. This subsection should list recurring characters, creators, and their significance. Add subsections for main protagonists, antagonists, and supporting cast where relevant.</p>
+
+      <h3>Notable examples</h3>
+      <ul>
+        <li><strong>Mickey Mouse</strong> — Walt Disney's flagship character (debut 1928).</li>
+        <li><strong>Bugs Bunny</strong> — Warner Bros.' wisecracking rabbit (debut 1940s).</li>
+        <li><strong>Tintin</strong> — European adventure comic (created by Hergé).</li>
+      </ul>
+    </section>
+
+    <section id="reception">
+      <h2>Reception &amp; impact</h2>
+      <p>Cartoons have shaped popular culture, politics, and education. Political cartoons influence public opinion; cartoons for children affect language and socialization; adult animation explores complex themes.</p>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery" aria-hidden="false">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Bugs_Bunny.svg/320px-Bugs_Bunny.svg.png" alt="Bugs Bunny" onclick="openLightbox(this.src,this.alt)"/>
+        <img src="https://upload.wikimedia.org/wikipedia/en/7/70/Mickey_Mouse.png" alt="Mickey Mouse" onclick="openLightbox(this.src,this.alt)"/>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Tintin.svg/320px-Tintin.svg.png" alt="Tintin" onclick="openLightbox(this.src,this.alt)"/>
+      </div>
+    </section>
+
+    <section id="references">
+      <h2>References</h2>
+      <ol class="references">
+        <li class="reference">Author. <em>Title of book or article</em>. Publisher/Journal, Year. (Add actual citations.)</li>
+        <li class="reference">Author. "Title". <em>Website</em>. Accessed YYYY-MM-DD. (Add URLs.)</li>
+      </ol>
+    </section>
+
+    <section id="external">
+      <h2>External links</h2>
+      <ul>
+        <li><a href="#">Official archives and museums</a></li>
+        <li><a href="#">Selected documentaries and interviews</a></li>
+      </ul>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <p>Content on this page is a user-created sample template and should be expanded with reliable sources before publication.</p>
+</footer>
+
+  </div>  <script>
+    // Simple lightbox for gallery (no libraries)
+    function openLightbox(src, alt){
+      const overlay = document.createElement('div');
+      overlay.style.position='fixed';overlay.style.left=0;overlay.style.top=0;overlay.style.right=0;overlay.style.bottom=0;
+      overlay.style.background='rgba(0,0,0,0.8)';overlay.style.display='flex';overlay.style.alignItems='center';overlay.style.justifyContent='center';
+      overlay.style.zIndex=9999;padding='20px';
+      overlay.addEventListener('click',()=>document.body.removeChild(overlay));
+      const img = document.createElement('img');img.src=src;img.alt=alt;img.style.maxWidth='90%';img.style.maxHeight='90%';img.style.borderRadius='6px';
+      overlay.appendChild(img);document.body.appendChild(overlay);
+    }
+  </script></body>
+</html>
